@@ -1,4 +1,4 @@
-KDiff# 
+## KDiff
 ### Installation 
 
 ### Configuration 
