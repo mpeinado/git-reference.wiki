@@ -9,6 +9,10 @@ git clone git@github.com:mpeinado/git-reference.git {GitReference}
 ## Status
 git status 
 
+Revert Local Changes 
+git checkout . 
+git checkout fileName
+
 ## Commit
 git add . - stages **ALL** modified files to be committed 
 git add fileName - - stages modified file to be committed 
