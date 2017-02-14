@@ -92,7 +92,7 @@ Fork is another way of saying clone or copy. Unlike a branch, a fork is independ
 * You don't want to manage user access on your repo 
 * You want fine-grain control over merging 
 * You want to discard experiments and changes easily
-* 
+
 
 ### Branching is recommended for development teams 
 * Team of programmers who trust each other and are in close communication 
