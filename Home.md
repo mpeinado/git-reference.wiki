@@ -3,26 +3,97 @@ Git commands that I use often.
 ## Clone / Checkout 
 git clone git@github.com:mpeinado/git-reference.git {GitReference}
 
-{GitReference} - directory where the code go into
+{GitReference} - directory where the code goes into
 
 
 ## Status
 git status 
 
-Revert Local Changes 
-git checkout . 
-git checkout fileName
+## Revert Local Changes 
+git checkout <fileName> - replace changes to <filename>
+
+git checkout . - replace all local changes
+
+This replaces changes in your working tree with the latest content in HEAD. Changes already added to the Index, as well as new files, will be kept. 
+
+git fetch origin 
+git reset --hard origin/master 
+The two lines above will drop all local changes and **commits** and fetch the latest history from the server. 
+
+
+## Add
+git add <filename> - adds <filename> to Index/staging area 
+
+git add . - adds all files to staging area 
 
 ## Commit
-git add . - stages **ALL** modified files to be committed 
-git add fileName - - stages modified file to be committed 
-
 git commit -m "My commit message"
+
+The file(s) are commited to the HEAD, but not in the remote repo yet. 
 
 **Push** 
 git push - will commit/push to the server 
 
+## Branching 
+master branch is the default branch when a repo is created 
+
+### Create branch and switch to it 
+git checkout -b <branchname>
+
+### Switch 
+git checkout master - switch back to master 
+
+### Push Branch to repo
+git push origin <branchname> 
+git push origin master 
+
+### Delete Branch 
+git branch -d <branchname>
+
+
+## Update 
+git pull - update local repo with newest commit 
+
+
+## Merge 
+git merge <branchname> - merge 
+
+### Solving conflicts 
+Solve conflicts manually and the add files 
+git add <filename>
+
+### Viewing changes before merging 
+git diff <sourcebranch> <targetbranch>
+
+
+## Log 
+git log - view repo history 
+
+git log --author=marco - view commits by marco 
+
+git log --name-status - only see files that have changed 
+
+git log --pretty=oneline - compressed log where one commit is one line 
+
+
+
+
 ## Fork 
 
 ## Pull Request 
+
+## Create a new git repository 
+git init 
+
+
+## Git Workflow 
+working directory - holds the actual files 
+Index - acts as staging area 
+HEAD - point to last commit made 
+
+## Tagging
+Tags are recommended for releases 
+git tag 1.0.0 1b2c3e4f5h - 1b2c3e4f5h is the first 10 digits of the commit id that you want to reference 
+
+
 
