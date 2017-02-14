@@ -10,19 +10,21 @@ git clone git@github.com:mpeinado/git-reference.git {GitReference}
 git status - shows files that have changed or added 
 
 ## Revert Local Changes 
-git checkout <file_Name> - replace changes to <filename>
+git chckout replaces changes in your working tree with the latest content in HEAD. Changes already added to the Index, as well as new files, will be kept. 
+
+git checkout {filename} - replace changes to {filename}
 
 git checkout . - replace all local changes
 
-This replaces changes in your working tree with the latest content in HEAD. Changes already added to the Index, as well as new files, will be kept. 
+
 
 git fetch origin 
 git reset --hard origin/master 
-The two lines above will drop all local changes and **commits** and fetch the latest history from the server. 
+The two lines above will drop all local changes **and commits** and fetch the latest history from the server. 
 
 
 ## Add
-git add <filename> - adds <filename> to Index/staging area 
+git add {filename} - adds <filename> to Index/staging area 
 
 git add . - adds all files to staging area 
 
@@ -94,6 +96,5 @@ HEAD - point to last commit made
 ## Tagging
 Tags are recommended for releases 
 git tag 1.0.0 1b2c3e4f5h - 1b2c3e4f5h is the first 10 digits of the commit id that you want to reference 
-
 
 
