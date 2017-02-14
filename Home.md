@@ -55,6 +55,7 @@ git branch -d {branchname}
 ## Update 
 git pull - update local repo with newest commit 
 
+git pull origin {branchname} - pull/update branch
 
 ## Merge 
 git merge {branchname} - merge 
