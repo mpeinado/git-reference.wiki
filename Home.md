@@ -7,10 +7,10 @@ git clone git@github.com:mpeinado/git-reference.git {GitReference}
 
 
 ## Status
-git status 
+git status - shows files that have changed or added 
 
 ## Revert Local Changes 
-git checkout <fileName> - replace changes to <filename>
+git checkout <file_Name> - replace changes to <filename>
 
 git checkout . - replace all local changes
 
