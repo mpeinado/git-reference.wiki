@@ -35,6 +35,8 @@ The file(s) are commited to the HEAD, but not in the remote repo yet.
 ## Push 
 git push - will commit/push to the server 
 
+git push origin {branchname} - push changes to branch on repo
+
 ## Branching 
 master branch is the default branch when a repo is created 
 
