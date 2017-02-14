@@ -17,14 +17,13 @@ git checkout {filename} - replace changes to {filename}
 git checkout . - replace all local changes
 
 
-
 git fetch origin 
 git reset --hard origin/master 
 The two lines above will drop all local changes **and commits** and fetch the latest history from the server. 
 
 
 ## Add
-git add {filename} - adds <filename> to Index/staging area 
+git add {filename} - adds {filename} to Index/staging area 
 
 git add . - adds all files to staging area 
 
@@ -33,24 +32,24 @@ git commit -m "My commit message"
 
 The file(s) are commited to the HEAD, but not in the remote repo yet. 
 
-**Push** 
+## Push 
 git push - will commit/push to the server 
 
 ## Branching 
 master branch is the default branch when a repo is created 
 
 ### Create branch and switch to it 
-git checkout -b <branchname>
+git checkout -b {branchname}
 
 ### Switch 
 git checkout master - switch back to master 
 
 ### Push Branch to repo
-git push origin <branchname> 
+git push origin {branchname} 
 git push origin master 
 
 ### Delete Branch 
-git branch -d <branchname>
+git branch -d {branchname}
 
 
 ## Update 
@@ -58,14 +57,14 @@ git pull - update local repo with newest commit
 
 
 ## Merge 
-git merge <branchname> - merge 
+git merge {branchname} - merge 
 
 ### Solving conflicts 
-Solve conflicts manually and the add files 
-git add <filename>
+Solve conflicts manually and the add files. Git will mark the files that have conflicts.  
+git add {filename}
 
 ### Viewing changes before merging 
-git diff <sourcebranch> <targetbranch>
+git diff {sourcebranch} {targetbranch}
 
 
 ## Log 
@@ -78,11 +77,30 @@ git log --name-status - only see files that have changed
 git log --pretty=oneline - compressed log where one commit is one line 
 
 
-
-
 ## Fork 
+Forking is a clone on the GitHub server side 
+You can't directly push back 
+
+## Branch or Fork - [Reference ](https://confluence.atlassian.com/bitbucket/branch-or-fork-your-repository-221450630.html) 
+Branching and forking provide two way of diverging from the main code line.
+
+A branch remains part of the original repository. A code branch knows about the trunk (original code base) it originated from. 
+
+Fork is another way of saying clone or copy. Unlike a branch, a fork is independent from the original repo. If the original repo is deleted, the fork remains. If you fork a repo, you get the repo and all of its branches. 
+
+### Fork works well in situations where, as a repot admin:
+* You don't want to manage user access on your repo 
+* You want fine-grain control over merging 
+* You want to discard experiments and changes easily
+* 
+
+### Branching is recommended for development teams 
+* Team of programmers who trust each other and are in close communication 
+* Development team has write access to the repo 
+* You have a rapid iteration cycle 
 
 ## Pull Request 
+**@TODO**
 
 ## Create a new git repository 
 git init 
@@ -97,4 +115,5 @@ HEAD - point to last commit made
 Tags are recommended for releases 
 git tag 1.0.0 1b2c3e4f5h - 1b2c3e4f5h is the first 10 digits of the commit id that you want to reference 
 
-
+@TODO 
+http://nvie.com/posts/a-successful-git-branching-model/
