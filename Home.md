@@ -9,6 +9,10 @@ git clone git@github.com:mpeinado/git-reference.git {GitReference}
 ## Status
 git status - shows files that have changed or added 
 
+git config --get remote.origin.url - determine the url of your local  branch 
+
+git remote show origin - pulls more details on the repo you are working on e.g. branches, urls
+
 ## Revert Local Changes 
 git chckout replaces changes in your working tree with the latest content in HEAD. Changes already added to the Index, as well as new files, will be kept. 
 
