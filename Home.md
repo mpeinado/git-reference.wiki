@@ -73,6 +73,8 @@ git add {filename}
 ### Viewing changes before merging 
 git diff {sourcebranch} {targetbranch}
 
+### Clean 
+git clean -d -f - Remove untracked directories in addition to untracked files
 
 ## Log 
 git log - view repo history 
