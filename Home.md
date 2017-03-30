@@ -13,6 +13,10 @@ git config --get remote.origin.url - determine the url of your local  branch
 
 git remote show origin - pulls more details on the repo you are working on e.g. branches, urls
 
+## Looking at Diffs
+git diff-tree --no-commit-id --name-only -r {revision} - show changed files for a given revision
+git difftool {revision} Content/Scripts/Portal/Portal.js - look at file changes for a given revision 
+
 ## Revert Local Changes 
 git chckout replaces changes in your working tree with the latest content in HEAD. Changes already added to the Index, as well as new files, will be kept. 
 
