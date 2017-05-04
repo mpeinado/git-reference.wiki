@@ -101,7 +101,7 @@ A branch remains part of the original repository. A code branch knows about the 
 
 Fork is another way of saying clone or copy. Unlike a branch, a fork is independent from the original repo. If the original repo is deleted, the fork remains. If you fork a repo, you get the repo and all of its branches. 
 
-### Fork works well in situations where, as a repot admin:
+### Fork works well in situations where, as a repo admin:
 * You don't want to manage user access on your repo 
 * You want fine-grain control over merging 
 * You want to discard experiments and changes easily
