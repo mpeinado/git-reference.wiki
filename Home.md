@@ -138,6 +138,11 @@ working directory - holds the actual files
 Index - acts as staging area 
 HEAD - point to last commit made 
 
+## Changing a commit message
+git commit --amend
+enter the new comment
+type ':q'
+
 ## Tagging
 Tags are recommended for releases 
 git tag 1.0.0 1b2c3e4f5h - 1b2c3e4f5h is the first 10 digits of the commit id that you want to reference 
