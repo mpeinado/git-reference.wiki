@@ -48,6 +48,9 @@ git push origin {branchname} - push changes to branch on repo
 ## Branching 
 master branch is the default branch when a repo is created 
 
+###
+git branch -a - will show branches on machine 
+
 ### Create branch and switch to it 
 git checkout -b {branchname}
 
