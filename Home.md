@@ -148,9 +148,13 @@ type ':q'
 
 ## Stashing your work
 git stash 
+
 switch branches 
+
 git stash list - see your stashes 
+
 git stash apply - apply the stash that you just stashed 
+
 git stash apply stash@{2} - apply one of the older stashes 
 
 ## Tagging
