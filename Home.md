@@ -157,6 +157,15 @@ git stash apply - apply the stash that you just stashed
 
 git stash apply stash@{2} - apply one of the older stashes 
 
+git stash clear - delete all stashes 
+
+## Cleaning your working directory 
+git clean -help 
+
+git clean -d -n - do a dry run to see what will be removed
+
+git clean -f -d - removes any files and its sub directories  
+
 ## Tagging
 Tags are recommended for releases 
 git tag 1.0.0 1b2c3e4f5h - 1b2c3e4f5h is the first 10 digits of the commit id that you want to reference 
