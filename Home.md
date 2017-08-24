@@ -94,6 +94,14 @@ git add {filename}
 ### Viewing changes before merging 
 git diff {sourcebranch} {targetbranch}
 
+## Revert Merge 
+git revert -, l {commitID} - revert merge a specific commit 
+
+## Reset branch 
+git fetch origin 
+
+git reset --hard origin/{branchname}
+
 ### Clean 
 git clean -d -f - Remove untracked directories in addition to untracked files
 
