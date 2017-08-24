@@ -95,9 +95,11 @@ git add {filename}
 git diff {sourcebranch} {targetbranch}
 
 ## Revert Merge 
-git revert -, l {commitID} - revert merge a specific commit 
+git revert -m l {commitID} - revert merge a specific commit 
 
 ## Reset branch 
+Reset branch to match the remote branch
+
 git fetch origin 
 
 git reset --hard origin/{branchname}
