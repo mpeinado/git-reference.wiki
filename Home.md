@@ -117,6 +117,8 @@ git log --name-status - only see files that have changed
 
 git log --pretty=oneline - compressed log where one commit is one line 
 
+gitk {fileName} - use gitk to view the log on a file
+
 
 ## Fork 
 Forking is a clone on the GitHub server side 
