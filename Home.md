@@ -185,3 +185,11 @@ git tag 1.0.0 1b2c3e4f5h - 1b2c3e4f5h is the first 10 digits of the commit id th
 
 @TODO 
 http://nvie.com/posts/a-successful-git-branching-model/
+
+## Push an existing folder
+cd existing_folder
+git init
+git remote add origin https://git.alteryx.com/mpeinado/alteryxcloudclienttest.git
+git add .
+git commit -m "Initial commit"
+git push -u origin master
