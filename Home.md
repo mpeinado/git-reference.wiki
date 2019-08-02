@@ -188,8 +188,13 @@ http://nvie.com/posts/a-successful-git-branching-model/
 
 ## Push an existing folder
 cd existing_folder
+
 git init
+
 git remote add origin https://git.alteryx.com/mpeinado/alteryxcloudclienttest.git
+
 git add .
+
 git commit -m "Initial commit"
+
 git push -u origin master
