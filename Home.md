@@ -191,7 +191,7 @@ cd existing_folder
 
 git init
 
-git remote add origin https://git.alteryx.com/mpeinado/alteryxcloudclienttest.git
+git remote add origin https://gitrepo.git
 
 git add .
 
