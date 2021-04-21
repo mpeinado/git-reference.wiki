@@ -88,6 +88,9 @@ git pull origin {branchname} - pull/update branch
 ## Merge 
 git merge {branchname} - merge 
 
+## Cherry-Pick
+git cherry-pick -m 1 160ad9143661cf88dd7a0c6e3b567f429f549994
+
 ### Solving conflicts 
 Solve conflicts manually and the add files. Git will mark the files that have conflicts.  
 git add {filename}
